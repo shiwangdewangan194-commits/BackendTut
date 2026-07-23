@@ -6,10 +6,18 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shiwangdewangan194-commits/BackendTut.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shiwangdewangan194-commits/BackendTut/issues"
+  },
+  "homepage": "https://github.com/shiwangdewangan194-commits/BackendTut#readme",
   "dependencies": {
     "express": "^5.2.1"
   }
